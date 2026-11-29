@@ -25,6 +25,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0078-subsets](https://github.com/praneet-pro/dsa-progress/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/praneet-pro/dsa-progress/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/praneet-pro/dsa-progress/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/praneet-pro/dsa-progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/praneet-pro/dsa-progress/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/praneet-pro/dsa-progress/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0137-single-number-ii) |
@@ -64,6 +65,7 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/praneet-pro/dsa-progress/tree/main/0070-climbing-stairs/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/praneet-pro/dsa-progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/praneet-pro/dsa-progress/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/praneet-pro/dsa-progress/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/praneet-pro/dsa-progress/tree/main/0322-coin-change/) | Medium |
