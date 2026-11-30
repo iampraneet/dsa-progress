@@ -93,6 +93,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0020-valid-parentheses](https://github.com/praneet-pro/dsa-progress/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/praneet-pro/dsa-progress/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/praneet-pro/dsa-progress/tree/main/0076-minimum-window-substring/) | Hard |
+| [0125-valid-palindrome](https://github.com/praneet-pro/dsa-progress/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/praneet-pro/dsa-progress/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/praneet-pro/dsa-progress/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/praneet-pro/dsa-progress/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -185,6 +186,7 @@ Each solution includes comments explaining the core idea and invariant.
 | ------- |
 | [0011-container-with-most-water](https://github.com/praneet-pro/dsa-progress/tree/main/0011-container-with-most-water/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0125-valid-palindrome](https://github.com/praneet-pro/dsa-progress/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/praneet-pro/dsa-progress/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/praneet-pro/dsa-progress/tree/master/0143-reorder-list) |
