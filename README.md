@@ -18,6 +18,7 @@ Each solution includes comments explaining the core idea and invariant.
 | ------- |
 | [0001-two-sum](https://github.com/praneet-pro/dsa-progress/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/praneet-pro/dsa-progress/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/praneet-pro/dsa-progress/tree/master/0015-3sum) |
 | [0036-valid-sudoku](https://github.com/praneet-pro/dsa-progress/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/praneet-pro/dsa-progress/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/praneet-pro/dsa-progress/tree/master/0056-merge-intervals) |
@@ -187,6 +188,7 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/praneet-pro/dsa-progress/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/praneet-pro/dsa-progress/tree/master/0015-3sum) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/praneet-pro/dsa-progress/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/praneet-pro/dsa-progress/tree/main/0141-linked-list-cycle/) | Easy |
@@ -335,6 +337,7 @@ Each solution includes comments explaining the core idea and invariant.
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/praneet-pro/dsa-progress/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/praneet-pro/dsa-progress/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/praneet-pro/dsa-progress/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/praneet-pro/dsa-progress/tree/master/0217-contains-duplicate) |
