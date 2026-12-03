@@ -22,6 +22,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0018-4sum](https://github.com/praneet-pro/dsa-progress/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/praneet-pro/dsa-progress/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0036-valid-sudoku](https://github.com/praneet-pro/dsa-progress/tree/master/0036-valid-sudoku) |
+| [0042-trapping-rain-water](https://github.com/praneet-pro/dsa-progress/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/praneet-pro/dsa-progress/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/praneet-pro/dsa-progress/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/praneet-pro/dsa-progress/tree/master/0057-insert-interval) |
@@ -67,6 +68,7 @@ Each solution includes comments explaining the core idea and invariant.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/praneet-pro/dsa-progress/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/praneet-pro/dsa-progress/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/praneet-pro/dsa-progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/praneet-pro/dsa-progress/tree/main/0198-house-robber/) | Medium |
@@ -193,6 +195,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0015-3sum](https://github.com/praneet-pro/dsa-progress/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/praneet-pro/dsa-progress/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/praneet-pro/dsa-progress/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/praneet-pro/dsa-progress/tree/master/0042-trapping-rain-water) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/praneet-pro/dsa-progress/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/praneet-pro/dsa-progress/tree/main/0141-linked-list-cycle/) | Easy |
@@ -211,6 +214,7 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/praneet-pro/dsa-progress/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/praneet-pro/dsa-progress/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/praneet-pro/dsa-progress/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/praneet-pro/dsa-progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/praneet-pro/dsa-progress/tree/master/0143-reorder-list) |
@@ -221,6 +225,7 @@ Each solution includes comments explaining the core idea and invariant.
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/praneet-pro/dsa-progress/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/praneet-pro/dsa-progress/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0496-next-greater-element-i](https://github.com/praneet-pro/dsa-progress/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/praneet-pro/dsa-progress/tree/master/0739-daily-temperatures) |
