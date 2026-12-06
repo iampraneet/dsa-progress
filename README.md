@@ -429,4 +429,8 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/praneet-pro/dsa-progress/tree/master/0547-number-of-provinces) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/praneet-pro/dsa-progress/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
