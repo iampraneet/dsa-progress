@@ -218,6 +218,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0084-largest-rectangle-in-histogram](https://github.com/praneet-pro/dsa-progress/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/praneet-pro/dsa-progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/praneet-pro/dsa-progress/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/praneet-pro/dsa-progress/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/praneet-pro/dsa-progress/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/praneet-pro/dsa-progress/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/praneet-pro/dsa-progress/tree/master/0739-daily-temperatures) |
@@ -370,6 +371,7 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/praneet-pro/dsa-progress/tree/master/0146-lru-cache) |
+| [0155-min-stack](https://github.com/praneet-pro/dsa-progress/tree/master/0155-min-stack) |
 | [0622-design-circular-queue](https://github.com/praneet-pro/dsa-progress/tree/master/0622-design-circular-queue) |
 | [0707-design-linked-list](https://github.com/praneet-pro/dsa-progress/tree/master/0707-design-linked-list) |
 | [0933-number-of-recent-calls](https://github.com/praneet-pro/dsa-progress/tree/master/0933-number-of-recent-calls) |
