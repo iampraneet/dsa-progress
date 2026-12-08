@@ -49,6 +49,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0347-top-k-frequent-elements](https://github.com/praneet-pro/dsa-progress/tree/master/0347-top-k-frequent-elements) |
 | [0463-island-perimeter](https://github.com/praneet-pro/dsa-progress/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/praneet-pro/dsa-progress/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/praneet-pro/dsa-progress/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/praneet-pro/dsa-progress/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0622-design-circular-queue](https://github.com/praneet-pro/dsa-progress/tree/master/0622-design-circular-queue) |
@@ -221,6 +222,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0155-min-stack](https://github.com/praneet-pro/dsa-progress/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/praneet-pro/dsa-progress/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/praneet-pro/dsa-progress/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/praneet-pro/dsa-progress/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/praneet-pro/dsa-progress/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Monotonic Stack
@@ -229,6 +231,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0042-trapping-rain-water](https://github.com/praneet-pro/dsa-progress/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/praneet-pro/dsa-progress/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0496-next-greater-element-i](https://github.com/praneet-pro/dsa-progress/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/praneet-pro/dsa-progress/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/praneet-pro/dsa-progress/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Bit Manipulation
