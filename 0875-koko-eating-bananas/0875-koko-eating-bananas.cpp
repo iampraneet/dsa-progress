@@ -1,27 +1,28 @@
 class Solution {
 public:
 
-    bool is_pos(vector<int>& piles, int h, int k) {
-        long long hrs = 0;
-        for(int i = 0; i < piles.size(); i++) {
-            hrs += (piles[i] + k - 1) / k;
+    bool is_possible(int n, vector<int>& piles, int h) {
+        int count = 0;
+
+        for(int x : piles) {
+            count += (x + n - 1) / n;
         }
-        return h >= hrs;
-    } 
+        return count <= h;
+    }
 
     int minEatingSpeed(vector<int>& piles, int h) {
-        int low = 1;
-        int high = *max_element(piles.begin(), piles.end());
+       int low = 1;
+       int high = *max_element(piles.begin(), piles.end());
 
         while(low < high) {
-            int mid = low + (high - low)/2;
+            int mid = low + (high - low) / 2;
 
-            if(is_pos(piles, h, mid))
+            if(is_possible(mid, piles, h)) {
                 high = mid;
-
-            else
+            } else {
                 low = mid + 1;
-        }
-        return low;
+            }
+       }
+       return low;
     }
 };
