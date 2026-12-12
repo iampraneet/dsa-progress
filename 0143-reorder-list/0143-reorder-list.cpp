@@ -31,22 +31,20 @@ public:
             slow = slow->next;
             fast = fast->next->next;
         }
-
-        ListNode* midHead = revList(slow->next);
+        
+        fast = revList(slow->next);
         slow->next = nullptr;
+        slow = head;
 
-        ListNode* temp1 = head;
-        ListNode*  temp2 = midHead;
+        while(fast != nullptr) {
+            ListNode* tmp1 = slow->next;
+            ListNode* tmp2 = fast->next;
 
-        while(temp2 != nullptr) {
-            ListNode* next1 = temp1->next;
-            ListNode* next2 = temp2->next;
+            slow->next = fast;
+            fast->next = tmp1;
 
-            temp1->next = temp2;
-            temp2->next = next1;
-
-            temp1 = next1;
-            temp2 = next2;
+            slow = tmp1;
+            fast = tmp2;
         }
     }
 };
