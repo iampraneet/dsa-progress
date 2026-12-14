@@ -311,6 +311,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/praneet-pro/dsa-progress/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0572-subtree-of-another-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0938-range-sum-of-bst) |
@@ -326,6 +327,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/praneet-pro/dsa-progress/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0463-island-perimeter](https://github.com/praneet-pro/dsa-progress/tree/master/0463-island-perimeter) |
 | [0547-number-of-provinces](https://github.com/praneet-pro/dsa-progress/tree/master/0547-number-of-provinces) |
+| [0572-subtree-of-another-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0938-range-sum-of-bst) |
 ## Binary Tree
@@ -338,6 +340,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/praneet-pro/dsa-progress/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0572-subtree-of-another-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0938-range-sum-of-bst) |
@@ -440,4 +443,12 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/praneet-pro/dsa-progress/tree/master/0239-sliding-window-maximum) |
+## String Matching
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0572-subtree-of-another-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
