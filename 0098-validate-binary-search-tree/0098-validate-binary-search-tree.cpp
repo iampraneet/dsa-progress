@@ -11,18 +11,18 @@
  */
 class Solution {
 public:
-    bool checkValid(TreeNode* root, long min_val, long max_val) {
-        if(root == NULL) return true;
+    bool isValid(TreeNode* root, long min_val, long max_val) {
+        if(root == nullptr) return true;
 
         if(root->val <= min_val || root->val >= max_val) return false;
 
-        bool isRightValid = checkValid(root->right, root->val, max_val);
-        bool isLeftValid = checkValid(root->left, min_val, root->val);
+        bool left_check = isValid(root->left, min_val, root->val);
+        bool right_check = isValid(root->right, root->val, max_val);
 
-        return isRightValid && isLeftValid;
+        return left_check && right_check;
     }
 
     bool isValidBST(TreeNode* root) {
-        return checkValid(root, LONG_MIN, LONG_MAX);
+       return isValid(root, LONG_MIN, LONG_MAX);
     }
 };
