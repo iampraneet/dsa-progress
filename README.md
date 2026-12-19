@@ -62,6 +62,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0973-k-closest-points-to-origin](https://github.com/praneet-pro/dsa-progress/tree/master/0973-k-closest-points-to-origin) |
 | [1004-max-consecutive-ones-iii](https://github.com/praneet-pro/dsa-progress/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/praneet-pro/dsa-progress/tree/main/1011-capacity-to-ship-packages-within-d-days/) | Medium |
+| [1046-last-stone-weight](https://github.com/praneet-pro/dsa-progress/tree/master/1046-last-stone-weight) |
 | [1248-count-number-of-nice-subarrays](https://github.com/praneet-pro/dsa-progress/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/praneet-pro/dsa-progress/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/praneet-pro/dsa-progress/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -305,6 +306,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0239-sliding-window-maximum](https://github.com/praneet-pro/dsa-progress/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/praneet-pro/dsa-progress/tree/master/0347-top-k-frequent-elements) |
 | [0973-k-closest-points-to-origin](https://github.com/praneet-pro/dsa-progress/tree/master/0973-k-closest-points-to-origin) |
+| [1046-last-stone-weight](https://github.com/praneet-pro/dsa-progress/tree/master/1046-last-stone-weight) |
 ## Merge Sort
 |  |
 | ------- |
