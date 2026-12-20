@@ -2,20 +2,22 @@ class Solution {
 public:
     vector<vector<int>> kClosest(vector<vector<int>>& points, int k) {
         priority_queue<pair<int, vector<int>>> pq;
+        
         for(int i = 0; i < points.size(); i++) {
             int x = points[i][0];
             int y = points[i][1];
-            int sqr = (x * x) + (y * y);
+            int dist = (x * x) + (y * y);
+            pq.push({dist, points[i]});
 
-            pq.push({sqr, points[i]});
-            if(pq.size() > k) pq.pop();
+            if(!pq.empty() && pq.size() > k) {
+                pq.pop();
+            }
         }
-
-        vector<vector<int>> ans;
+        vector<vector<int>> res;
         while(!pq.empty()) {
-            ans.push_back(pq.top().second);
+            res.push_back(pq.top().second);
             pq.pop();
         }
-        return ans;
+        return res;
     }
 };
