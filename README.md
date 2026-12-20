@@ -476,4 +476,8 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/praneet-pro/dsa-progress/tree/master/0124-binary-tree-maximum-path-sum) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/praneet-pro/dsa-progress/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
