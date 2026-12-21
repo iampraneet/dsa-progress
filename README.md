@@ -54,6 +54,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0503-next-greater-element-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/praneet-pro/dsa-progress/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/praneet-pro/dsa-progress/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0621-task-scheduler](https://github.com/praneet-pro/dsa-progress/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/praneet-pro/dsa-progress/tree/master/0622-design-circular-queue) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/praneet-pro/dsa-progress/tree/main/0673-number-of-longest-increasing-subsequence/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/praneet-pro/dsa-progress/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -96,6 +97,7 @@ Each solution includes comments explaining the core idea and invariant.
 | ------- |
 | [0011-container-with-most-water](https://github.com/praneet-pro/dsa-progress/tree/main/0011-container-with-most-water/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/praneet-pro/dsa-progress/tree/main/0334-increasing-triplet-subsequence/) | Medium |
+| [0621-task-scheduler](https://github.com/praneet-pro/dsa-progress/tree/master/0621-task-scheduler) |
 | [0680-valid-palindrome-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0680-valid-palindrome-ii) |
 ## String
 |  |
@@ -137,6 +139,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0496-next-greater-element-i](https://github.com/praneet-pro/dsa-progress/tree/main/0496-next-greater-element-i/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/praneet-pro/dsa-progress/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/praneet-pro/dsa-progress/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0621-task-scheduler](https://github.com/praneet-pro/dsa-progress/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/praneet-pro/dsa-progress/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1248-count-number-of-nice-subarrays](https://github.com/praneet-pro/dsa-progress/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/praneet-pro/dsa-progress/tree/main/1371-find-the-longest-substring-containing-vowels-in-even-counts/) | Medium |
@@ -305,6 +308,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0215-kth-largest-element-in-an-array](https://github.com/praneet-pro/dsa-progress/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/praneet-pro/dsa-progress/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/praneet-pro/dsa-progress/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/praneet-pro/dsa-progress/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/praneet-pro/dsa-progress/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/praneet-pro/dsa-progress/tree/master/1046-last-stone-weight) |
 ## Merge Sort
@@ -381,6 +385,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0242-valid-anagram](https://github.com/praneet-pro/dsa-progress/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/praneet-pro/dsa-progress/tree/master/0347-top-k-frequent-elements) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/praneet-pro/dsa-progress/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0621-task-scheduler](https://github.com/praneet-pro/dsa-progress/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/praneet-pro/dsa-progress/tree/master/0973-k-closest-points-to-origin) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/praneet-pro/dsa-progress/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Quickselect
@@ -432,6 +437,7 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/praneet-pro/dsa-progress/tree/master/0347-top-k-frequent-elements) |
+| [0621-task-scheduler](https://github.com/praneet-pro/dsa-progress/tree/master/0621-task-scheduler) |
 ## Binary Search Tree
 |  |
 | ------- |
