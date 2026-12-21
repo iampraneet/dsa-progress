@@ -70,6 +70,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/praneet-pro/dsa-progress/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [1590-make-sum-divisible-by-p](https://github.com/praneet-pro/dsa-progress/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/praneet-pro/dsa-progress/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2365-task-scheduler-ii](https://github.com/praneet-pro/dsa-progress/tree/master/2365-task-scheduler-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -146,6 +147,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [1542-find-longest-awesome-substring](https://github.com/praneet-pro/dsa-progress/tree/main/1542-find-longest-awesome-substring/) | Hard |
 | [1590-make-sum-divisible-by-p](https://github.com/praneet-pro/dsa-progress/tree/main/1590-make-sum-divisible-by-p/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/praneet-pro/dsa-progress/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2365-task-scheduler-ii](https://github.com/praneet-pro/dsa-progress/tree/master/2365-task-scheduler-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -486,4 +488,8 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/praneet-pro/dsa-progress/tree/master/0973-k-closest-points-to-origin) |
+## Simulation
+|  |
+| ------- |
+| [2365-task-scheduler-ii](https://github.com/praneet-pro/dsa-progress/tree/master/2365-task-scheduler-ii) |
 <!---LeetCode Topics End-->
