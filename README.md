@@ -30,6 +30,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0056-merge-intervals](https://github.com/praneet-pro/dsa-progress/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/praneet-pro/dsa-progress/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/praneet-pro/dsa-progress/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/praneet-pro/dsa-progress/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/praneet-pro/dsa-progress/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/praneet-pro/dsa-progress/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0090-subsets-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0090-subsets-ii) |
@@ -111,6 +112,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0020-valid-parentheses](https://github.com/praneet-pro/dsa-progress/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/praneet-pro/dsa-progress/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/praneet-pro/dsa-progress/tree/main/0076-minimum-window-substring/) | Hard |
+| [0079-word-search](https://github.com/praneet-pro/dsa-progress/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/praneet-pro/dsa-progress/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/praneet-pro/dsa-progress/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/praneet-pro/dsa-progress/tree/master/0344-reverse-string) |
@@ -344,6 +346,7 @@ Each solution includes comments explaining the core idea and invariant.
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/praneet-pro/dsa-progress/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/praneet-pro/dsa-progress/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/praneet-pro/dsa-progress/tree/master/0100-same-tree) |
@@ -409,6 +412,7 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/praneet-pro/dsa-progress/tree/master/0036-valid-sudoku) |
+| [0079-word-search](https://github.com/praneet-pro/dsa-progress/tree/master/0079-word-search) |
 | [0463-island-perimeter](https://github.com/praneet-pro/dsa-progress/tree/master/0463-island-perimeter) |
 ## Design
 |  |
@@ -426,6 +430,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0046-permutations](https://github.com/praneet-pro/dsa-progress/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/praneet-pro/dsa-progress/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/praneet-pro/dsa-progress/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0090-subsets-ii) |
 ## Queue
 |  |
