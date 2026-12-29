@@ -27,6 +27,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0046-permutations](https://github.com/praneet-pro/dsa-progress/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/praneet-pro/dsa-progress/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/praneet-pro/dsa-progress/tree/master/0051-n-queens) |
 | [0056-merge-intervals](https://github.com/praneet-pro/dsa-progress/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/praneet-pro/dsa-progress/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/praneet-pro/dsa-progress/tree/master/0078-subsets) |
@@ -429,6 +430,7 @@ Each solution includes comments explaining the core idea and invariant.
 | [0039-combination-sum](https://github.com/praneet-pro/dsa-progress/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/praneet-pro/dsa-progress/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/praneet-pro/dsa-progress/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/praneet-pro/dsa-progress/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/praneet-pro/dsa-progress/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/praneet-pro/dsa-progress/tree/master/0090-subsets-ii) |
@@ -512,4 +514,8 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [2365-task-scheduler-ii](https://github.com/praneet-pro/dsa-progress/tree/master/2365-task-scheduler-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/praneet-pro/dsa-progress/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
