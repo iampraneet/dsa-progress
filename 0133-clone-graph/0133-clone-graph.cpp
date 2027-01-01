@@ -21,25 +21,27 @@ public:
 
 class Solution {
 public:
-    Node* dfs(Node* node, unordered_map<Node*, Node*>& mp) {
-        if(mp.count(node)) {
-            return mp[node];
-        }
-
-        Node* clone = new Node(node->val);
-        mp[node] = clone;
-
-        for(Node* n : node->neighbors) {
-            clone->neighbors.push_back(dfs(n, mp));
-        }
-        return clone;
-    }
-
     Node* cloneGraph(Node* node) {
         if(node == nullptr) return node;
 
         unordered_map<Node*, Node*> mp;
-        dfs(node, mp);
-        return dfs(node, mp);
+        queue<Node*> q;
+
+        mp[node] = new Node(node->val);
+        q.push(node);
+
+        while(!q.empty()) {
+            Node* curr = q.front(); 
+            q.pop();
+
+            for(Node* n : curr->neighbors) {
+                if(!mp.count(n)) {
+                    mp[n] = new Node(n->val);
+                    q.push(n);
+                }
+                mp[curr]->neighbors.push_back(mp[n]);
+            }
+        }
+        return mp[node];
     }
 };
