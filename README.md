@@ -81,6 +81,7 @@ Each solution includes comments explaining the core idea and invariant.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/praneet-pro/dsa-progress/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/praneet-pro/dsa-progress/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/praneet-pro/dsa-progress/tree/main/0070-climbing-stairs/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/praneet-pro/dsa-progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -111,6 +112,7 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/praneet-pro/dsa-progress/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0005-longest-palindromic-substring](https://github.com/praneet-pro/dsa-progress/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/praneet-pro/dsa-progress/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/praneet-pro/dsa-progress/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/praneet-pro/dsa-progress/tree/main/0076-minimum-window-substring/) | Hard |
@@ -212,6 +214,7 @@ Each solution includes comments explaining the core idea and invariant.
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/praneet-pro/dsa-progress/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/praneet-pro/dsa-progress/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/praneet-pro/dsa-progress/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/praneet-pro/dsa-progress/tree/master/0018-4sum) |
@@ -527,4 +530,8 @@ Each solution includes comments explaining the core idea and invariant.
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/praneet-pro/dsa-progress/tree/master/0051-n-queens) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/praneet-pro/dsa-progress/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
